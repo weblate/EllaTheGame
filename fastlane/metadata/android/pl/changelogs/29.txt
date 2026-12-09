@@ -1,0 +1,3 @@
+- Aktualizacja zależności (Unity, Yodo1, Gry Google Play, zakupy w aplikacji) ⚙️
+- Usunięto wycofany EasyMobile Pro, Gry Google Play działają teraz przez kod natywny 🥀
+- Poprawki błędów 🐛

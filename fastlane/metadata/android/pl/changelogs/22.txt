@@ -1,0 +1,3 @@
+- Ulepszona tabela wyników
+- Uporządkowany kod
+- Poprawione tłumaczenia

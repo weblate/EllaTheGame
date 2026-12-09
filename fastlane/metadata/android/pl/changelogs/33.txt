@@ -1,0 +1,6 @@
+- 🛠️ Zaktualizowane zależności
+- 🛠️ Nowsza wersja Yodo1 SDK
+- 🛠️ Nowsza wersja Google Play Games SDK
+- 🛠️ Nowsza wersja Google Play Billing SDK
+- 🤖 Obsługa Androida 16
+- 🌍 Zaktualizowane tłumaczenia
